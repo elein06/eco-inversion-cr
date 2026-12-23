@@ -1,7 +1,7 @@
 # Imagen de la API. La publica y despliega el workflow de publicación (5.5 y
 # 6.1); la política U1 del 3.4 exige el USER no root de la etapa final.
 # Imagen base fijada por digest: Renovate (7.6) propone los cambios por PR.
-FROM python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+FROM python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14
 
 WORKDIR /app
 
